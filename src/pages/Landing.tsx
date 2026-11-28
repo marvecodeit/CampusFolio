@@ -4,6 +4,7 @@ import { Avatar } from '../components/Avatar'
 import { categories, services } from '../data'
 import type { IconName } from '../icons'
 import { Icon } from '../icons'
+import Navbar from '../components/Navbar'
 
 const stats = [
   { value: '2,400+', label: 'students on campus' },
@@ -87,30 +88,9 @@ export default function LandingPage() {
         Skip to content
       </a>
 
-      <header className='landing-header'>
-        <div className='landing-header__inner'>
-          <Brand subtitle='Anchor University Lagos' />
+     <Navbar />
 
-          <nav aria-label='Primary' className='landing-nav'>
-            <a href='#features'>Why Folio</a>
-            <a href='#categories'>Categories</a>
-            <a href='#how'>How it works</a>
-            <a href='#safety'>Safety</a>
-          </nav>
-
-          <div className='landing-header__actions'>
-            <Link className='landing-login' to='/login'>
-              Log in
-            </Link>
-            <Link className='btn btn--primary btn--small' to='/signup'>
-              Get started
-              <Icon name='arrow-right' size={16} />
-            </Link>
-          </div>
-        </div>
-      </header>
-
-      <main id='main'>
+      {/* <main id='main'>
         <section className='landing-hero'>
           <div className='landing-hero__copy'>
             <p className='hero__eyebrow'>
@@ -414,9 +394,9 @@ export default function LandingPage() {
             </Link>
           </div>
         </section>
-      </main>
+      </main> */}
 
-      <footer className='landing-footer'>
+      {/* <footer className='landing-footer'>
         <div className='landing-footer__top'>
           <div className='landing-footer__brand'>
             <Brand subtitle='Anchor University Lagos' />
@@ -452,7 +432,7 @@ export default function LandingPage() {
           <span>© 2026 Campus Folio · Anchor University Lagos</span>
           <span>Contributors: Onyema Marvellous &amp; Claude</span>
         </div>
-      </footer>
+      </footer> */}
     </div>
   )
 }
